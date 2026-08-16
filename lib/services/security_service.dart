@@ -9,7 +9,7 @@ import '../models/lineage_exception.dart';
 /// and holds no mutable state of its own (stateless paradigm).
 class LsaApiService {
   static const String _endpoint =
-      'https://api.habotconnect.com/v1/compliance/verify';
+      'http://localhost:8080/v1/compliance/verify';
 
   const LsaApiService();
 
